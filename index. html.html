@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamilarasan N - Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+    header h1 { color: white; font-size: 1.8em; }
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #4ecdc4; }
+
+    /* Profile Image */
+    .profile-img {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .profile-img img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      border: 4px solid white;
+    }
+
+    /* Section Styling */
+    section {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      padding: 40px;
+      margin-bottom: 40px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+    }
+    section h2 {
+      color: #667eea;
+      font-size: 2em;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    section h2::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(45deg, #667eea, #764ba2);
+      margin: 10px auto;
+      border-radius: 2px;
+    }
+
+    .profile-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .info-card {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      padding: 20px;
+      border-radius: 15px;
+      color: white;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    .info-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+    .info-card h3 { margin-bottom: 10px; }
+
+    /* Footer */
+    .footer {
+      background: rgba(0, 0, 0, 0.8);
+      color: white;
+      text-align: center;
+      padding: 30px;
+      border-radius: 15px;
+    }
+    .footer h3 { margin-bottom: 10px; color: #4ecdc4; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav { display: flex; flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+      </nav>
+    </header>
+
+    <!-- Profile Image -->
+    <div class="profile-img" id="home">
+      <img src="IMG_20250413_085215.jpeg" alt="Profile Image">
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p style="text-align:center; font-size:1.2em;">
+        My name is <b>Tamilarasan. N</b>. I am currently studying 
+        <b>B.Sc Computer Science (2nd Year)</b> at LNG Government College, Ponneri.
+      </p>
+      <div class="profile-info">
+        <div class="info-card">
+          <h3>👨‍🎓 Name</h3>
+          <p>Tamilarasan N</p>
+        </div>
+        <div class="info-card">
+          <h3>📚 Education</h3>
+          <p>B.Sc Computer Science<br>2nd Year</p>
+        </div>
+        <div class="info-card">
+          <h3>🏫 Institution</h3>
+          <p>LNG Government College, Ponneri</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="profile-info">
+        <div class="info-card"><h3>🤖 AI</h3><p>Artificial Intelligence</p></div>
+        <div class="info-card"><h3>🌐 Web Development</h3><p>HTML, CSS, JavaScript</p></div>
+        <div class="info-card"><h3>💼 MS Office</h3><p>Word, Excel, PowerPoint</p></div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="profile-info">
+        <div class="info-card"><h3>🤖 AI</h3><p>Worked on AI projects and problem solving</p></div>
+        <div class="info-card"><h3>🌐 Web Development</h3><p>Designed personal portfolio and practice projects</p></div>
+        <div class="info-card"><h3>💼 MS Office</h3><p>Experienced in MS Word, Excel & PowerPoint</p></div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer">
+      <h3>Get In Touch</h3>
+      <p>📧 ntamilarasan7867@gmail.com</p>
+      <p>🎓 B.Sc Computer Science Student</p>
+      <p>🏛️ LNG Government College, Ponneri</p>
+    </div>
+  </div>
+</body>
+</html>
